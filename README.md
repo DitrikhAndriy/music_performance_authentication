@@ -38,7 +38,7 @@ pip install -r requirements.txt
 Run the web application:
 
 ```bash
-python web.py
+python web/app.py
 ```
 
 Then open:
